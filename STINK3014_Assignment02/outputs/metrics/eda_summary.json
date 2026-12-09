@@ -1,0 +1,573 @@
+{
+  "n_rows": 500,
+  "n_cols_total": 9,
+  "n_features": 8,
+  "columns": [
+    "ID",
+    "Age",
+    "BMI",
+    "Workout_Freq",
+    "Avg_Steps",
+    "Monthly_Spend",
+    "Stress_Level",
+    "Sleep_Hours",
+    "Diet_Quality"
+  ],
+  "dtypes": {
+    "ID": "int64",
+    "Age": "int64",
+    "BMI": "float64",
+    "Workout_Freq": "int64",
+    "Avg_Steps": "int64",
+    "Monthly_Spend": "int64",
+    "Stress_Level": "int64",
+    "Sleep_Hours": "float64",
+    "Diet_Quality": "int64"
+  },
+  "missing_values": {
+    "ID": 0,
+    "Age": 0,
+    "BMI": 0,
+    "Workout_Freq": 0,
+    "Avg_Steps": 0,
+    "Monthly_Spend": 0,
+    "Stress_Level": 0,
+    "Sleep_Hours": 0,
+    "Diet_Quality": 0
+  },
+  "total_missing": 0,
+  "duplicate_rows": 0,
+  "duplicate_feature_rows": 0,
+  "descriptive_stats": {
+    "Age": {
+      "count": 500.0,
+      "mean": 40.436,
+      "std": 11.6561,
+      "min": 20.0,
+      "25%": 31.0,
+      "50%": 42.0,
+      "75%": 51.0,
+      "max": 59.0,
+      "median": 42.0,
+      "skewness": -0.1854,
+      "kurtosis": -1.1798,
+      "iqr": 20.0
+    },
+    "BMI": {
+      "count": 500.0,
+      "mean": 26.188,
+      "std": 4.334,
+      "min": 11.7,
+      "25%": 23.475,
+      "50%": 26.35,
+      "75%": 29.1,
+      "max": 38.7,
+      "median": 26.35,
+      "skewness": -0.1503,
+      "kurtosis": 0.1534,
+      "iqr": 5.625
+    },
+    "Workout_Freq": {
+      "count": 500.0,
+      "mean": 2.942,
+      "std": 1.9866,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 5.0,
+      "max": 6.0,
+      "median": 3.0,
+      "skewness": 0.0097,
+      "kurtosis": -1.2434,
+      "iqr": 4.0
+    },
+    "Avg_Steps": {
+      "count": 500.0,
+      "mean": 7564.668,
+      "std": 2595.3923,
+      "min": 3001.0,
+      "25%": 5367.25,
+      "50%": 7748.5,
+      "75%": 9796.5,
+      "max": 11984.0,
+      "median": 7748.5,
+      "skewness": -0.1226,
+      "kurtosis": -1.1764,
+      "iqr": 4429.25
+    },
+    "Monthly_Spend": {
+      "count": 500.0,
+      "mean": 151.394,
+      "std": 61.8992,
+      "min": 41.0,
+      "25%": 99.75,
+      "50%": 153.5,
+      "75%": 201.0,
+      "max": 259.0,
+      "median": 153.5,
+      "skewness": -0.0707,
+      "kurtosis": -1.0794,
+      "iqr": 101.25
+    },
+    "Stress_Level": {
+      "count": 500.0,
+      "mean": 4.928,
+      "std": 2.5776,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 5.0,
+      "75%": 7.0,
+      "max": 9.0,
+      "median": 5.0,
+      "skewness": 0.0595,
+      "kurtosis": -1.2091,
+      "iqr": 4.0
+    },
+    "Sleep_Hours": {
+      "count": 500.0,
+      "mean": 6.5678,
+      "std": 1.0038,
+      "min": 3.1,
+      "25%": 5.9,
+      "50%": 6.6,
+      "75%": 7.3,
+      "max": 10.0,
+      "median": 6.6,
+      "skewness": 0.0078,
+      "kurtosis": -0.0356,
+      "iqr": 1.4
+    },
+    "Diet_Quality": {
+      "count": 500.0,
+      "mean": 5.046,
+      "std": 2.5607,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 5.0,
+      "75%": 7.0,
+      "max": 9.0,
+      "median": 5.0,
+      "skewness": -0.0859,
+      "kurtosis": -1.2234,
+      "iqr": 4.0
+    }
+  },
+  "outliers_iqr": {
+    "Age": {
+      "q1": 31.0,
+      "q3": 51.0,
+      "iqr": 20.0,
+      "lower_bound": 1.0,
+      "upper_bound": 81.0,
+      "outlier_count": 0,
+      "outlier_values": []
+    },
+    "BMI": {
+      "q1": 23.475,
+      "q3": 29.1,
+      "iqr": 5.625,
+      "lower_bound": 15.0375,
+      "upper_bound": 37.5375,
+      "outlier_count": 3,
+      "outlier_values": [
+        11.7,
+        12.1,
+        38.7
+      ]
+    },
+    "Workout_Freq": {
+      "q1": 1.0,
+      "q3": 5.0,
+      "iqr": 4.0,
+      "lower_bound": -5.0,
+      "upper_bound": 11.0,
+      "outlier_count": 0,
+      "outlier_values": []
+    },
+    "Avg_Steps": {
+      "q1": 5367.25,
+      "q3": 9796.5,
+      "iqr": 4429.25,
+      "lower_bound": -1276.625,
+      "upper_bound": 16440.375,
+      "outlier_count": 0,
+      "outlier_values": []
+    },
+    "Monthly_Spend": {
+      "q1": 99.75,
+      "q3": 201.0,
+      "iqr": 101.25,
+      "lower_bound": -52.125,
+      "upper_bound": 352.875,
+      "outlier_count": 0,
+      "outlier_values": []
+    },
+    "Stress_Level": {
+      "q1": 3.0,
+      "q3": 7.0,
+      "iqr": 4.0,
+      "lower_bound": -3.0,
+      "upper_bound": 13.0,
+      "outlier_count": 0,
+      "outlier_values": []
+    },
+    "Sleep_Hours": {
+      "q1": 5.9,
+      "q3": 7.3,
+      "iqr": 1.4,
+      "lower_bound": 3.8,
+      "upper_bound": 9.4,
+      "outlier_count": 3,
+      "outlier_values": [
+        3.1,
+        3.6,
+        10.0
+      ]
+    },
+    "Diet_Quality": {
+      "q1": 3.0,
+      "q3": 7.0,
+      "iqr": 4.0,
+      "lower_bound": -3.0,
+      "upper_bound": 13.0,
+      "outlier_count": 0,
+      "outlier_values": []
+    }
+  },
+  "correlation_matrix": {
+    "Age": {
+      "Age": 1.0,
+      "BMI": -0.013,
+      "Workout_Freq": -0.0305,
+      "Avg_Steps": -0.0704,
+      "Monthly_Spend": -0.0102,
+      "Stress_Level": -0.0136,
+      "Sleep_Hours": 0.0214,
+      "Diet_Quality": -0.0201
+    },
+    "BMI": {
+      "Age": -0.013,
+      "BMI": 1.0,
+      "Workout_Freq": 0.1146,
+      "Avg_Steps": 0.0909,
+      "Monthly_Spend": -0.0328,
+      "Stress_Level": -0.0274,
+      "Sleep_Hours": -0.0221,
+      "Diet_Quality": 0.0123
+    },
+    "Workout_Freq": {
+      "Age": -0.0305,
+      "BMI": 0.1146,
+      "Workout_Freq": 1.0,
+      "Avg_Steps": 0.0248,
+      "Monthly_Spend": -0.0485,
+      "Stress_Level": -0.1167,
+      "Sleep_Hours": -0.0208,
+      "Diet_Quality": -0.018
+    },
+    "Avg_Steps": {
+      "Age": -0.0704,
+      "BMI": 0.0909,
+      "Workout_Freq": 0.0248,
+      "Avg_Steps": 1.0,
+      "Monthly_Spend": -0.0025,
+      "Stress_Level": 0.0133,
+      "Sleep_Hours": 0.048,
+      "Diet_Quality": -0.0276
+    },
+    "Monthly_Spend": {
+      "Age": -0.0102,
+      "BMI": -0.0328,
+      "Workout_Freq": -0.0485,
+      "Avg_Steps": -0.0025,
+      "Monthly_Spend": 1.0,
+      "Stress_Level": 0.0162,
+      "Sleep_Hours": 0.0153,
+      "Diet_Quality": 0.0358
+    },
+    "Stress_Level": {
+      "Age": -0.0136,
+      "BMI": -0.0274,
+      "Workout_Freq": -0.1167,
+      "Avg_Steps": 0.0133,
+      "Monthly_Spend": 0.0162,
+      "Stress_Level": 1.0,
+      "Sleep_Hours": -0.0076,
+      "Diet_Quality": -0.0037
+    },
+    "Sleep_Hours": {
+      "Age": 0.0214,
+      "BMI": -0.0221,
+      "Workout_Freq": -0.0208,
+      "Avg_Steps": 0.048,
+      "Monthly_Spend": 0.0153,
+      "Stress_Level": -0.0076,
+      "Sleep_Hours": 1.0,
+      "Diet_Quality": 0.0127
+    },
+    "Diet_Quality": {
+      "Age": -0.0201,
+      "BMI": 0.0123,
+      "Workout_Freq": -0.018,
+      "Avg_Steps": -0.0276,
+      "Monthly_Spend": 0.0358,
+      "Stress_Level": -0.0037,
+      "Sleep_Hours": 0.0127,
+      "Diet_Quality": 1.0
+    }
+  },
+  "top_correlations": [
+    {
+      "feature_1": "Workout_Freq",
+      "feature_2": "Stress_Level",
+      "r": -0.1167,
+      "p_value": 0.009,
+      "direction": "negative",
+      "strength": "weak",
+      "significant_005": true
+    },
+    {
+      "feature_1": "BMI",
+      "feature_2": "Workout_Freq",
+      "r": 0.1146,
+      "p_value": 0.0103,
+      "direction": "positive",
+      "strength": "weak",
+      "significant_005": true
+    },
+    {
+      "feature_1": "BMI",
+      "feature_2": "Avg_Steps",
+      "r": 0.0909,
+      "p_value": 0.0423,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": true
+    },
+    {
+      "feature_1": "Age",
+      "feature_2": "Avg_Steps",
+      "r": -0.0704,
+      "p_value": 0.1158,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Workout_Freq",
+      "feature_2": "Monthly_Spend",
+      "r": -0.0485,
+      "p_value": 0.2788,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Avg_Steps",
+      "feature_2": "Sleep_Hours",
+      "r": 0.048,
+      "p_value": 0.2839,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Monthly_Spend",
+      "feature_2": "Diet_Quality",
+      "r": 0.0358,
+      "p_value": 0.4242,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "BMI",
+      "feature_2": "Monthly_Spend",
+      "r": -0.0328,
+      "p_value": 0.4641,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Age",
+      "feature_2": "Workout_Freq",
+      "r": -0.0305,
+      "p_value": 0.4963,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Avg_Steps",
+      "feature_2": "Diet_Quality",
+      "r": -0.0276,
+      "p_value": 0.5379,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "BMI",
+      "feature_2": "Stress_Level",
+      "r": -0.0274,
+      "p_value": 0.5413,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Workout_Freq",
+      "feature_2": "Avg_Steps",
+      "r": 0.0248,
+      "p_value": 0.5795,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "BMI",
+      "feature_2": "Sleep_Hours",
+      "r": -0.0221,
+      "p_value": 0.6212,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Age",
+      "feature_2": "Sleep_Hours",
+      "r": 0.0214,
+      "p_value": 0.6337,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Workout_Freq",
+      "feature_2": "Sleep_Hours",
+      "r": -0.0208,
+      "p_value": 0.6421,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Age",
+      "feature_2": "Diet_Quality",
+      "r": -0.0201,
+      "p_value": 0.6543,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Workout_Freq",
+      "feature_2": "Diet_Quality",
+      "r": -0.018,
+      "p_value": 0.6882,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Monthly_Spend",
+      "feature_2": "Stress_Level",
+      "r": 0.0162,
+      "p_value": 0.7173,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Monthly_Spend",
+      "feature_2": "Sleep_Hours",
+      "r": 0.0153,
+      "p_value": 0.7324,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Age",
+      "feature_2": "Stress_Level",
+      "r": -0.0136,
+      "p_value": 0.7623,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Avg_Steps",
+      "feature_2": "Stress_Level",
+      "r": 0.0133,
+      "p_value": 0.7659,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Age",
+      "feature_2": "BMI",
+      "r": -0.013,
+      "p_value": 0.7716,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Sleep_Hours",
+      "feature_2": "Diet_Quality",
+      "r": 0.0127,
+      "p_value": 0.7763,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "BMI",
+      "feature_2": "Diet_Quality",
+      "r": 0.0123,
+      "p_value": 0.7846,
+      "direction": "positive",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Age",
+      "feature_2": "Monthly_Spend",
+      "r": -0.0102,
+      "p_value": 0.8194,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Stress_Level",
+      "feature_2": "Sleep_Hours",
+      "r": -0.0076,
+      "p_value": 0.8648,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Stress_Level",
+      "feature_2": "Diet_Quality",
+      "r": -0.0037,
+      "p_value": 0.9334,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    },
+    {
+      "feature_1": "Avg_Steps",
+      "feature_2": "Monthly_Spend",
+      "r": -0.0025,
+      "p_value": 0.9553,
+      "direction": "negative",
+      "strength": "very weak / negligible",
+      "significant_005": false
+    }
+  ]
+}

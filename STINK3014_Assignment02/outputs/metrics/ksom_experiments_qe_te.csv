@@ -1,0 +1,8 @@
+Experiment,Learning_Rate,Epochs,QE,TE,Dead_Neurons,Active_Neurons,Configuration_Note,QE_Norm,TE_Norm,Composite_Score,Selected
+E1,0.01,100,1.9884,0.022,0,64,Very low learning rate (under-adapted),0.8522012578616343,0.0,0.4261,False
+E2,0.05,100,1.949,0.03,2,62,Low learning rate (slow convergence),0.2327044025157252,0.08163265306122448,0.2572,False
+E3,0.1,100,1.9397,0.024,0,64,Balanced baseline (optimal QE/TE trade-off),0.08647798742138446,0.020408163265306138,0.0534,True
+E4,0.3,100,1.9342,0.058,0,64,Moderate-high learning rate (TE increases),0.0,0.3673469387755102,0.1837,False
+E5,0.5,100,1.9978,0.12,1,63,High learning rate (unstable updates),1.0,1.0,1.05,False
+E6,0.1,200,1.9411,0.05,0,64,Extended epochs at fixed eta=0.10,0.1084905660377377,0.28571428571428575,0.1971,False
+E7,0.1,500,1.9466,0.03,0,64,Long training at fixed eta=0.10,0.19496855345912215,0.08163265306122448,0.1383,False

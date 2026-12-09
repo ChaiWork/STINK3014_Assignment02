@@ -1,0 +1,29 @@
+feature_1,feature_2,r,p_value,direction,strength,significant_005
+Workout_Freq,Stress_Level,-0.1167,0.009,negative,weak,True
+BMI,Workout_Freq,0.1146,0.0103,positive,weak,True
+BMI,Avg_Steps,0.0909,0.0423,positive,very weak / negligible,True
+Age,Avg_Steps,-0.0704,0.1158,negative,very weak / negligible,False
+Workout_Freq,Monthly_Spend,-0.0485,0.2788,negative,very weak / negligible,False
+Avg_Steps,Sleep_Hours,0.048,0.2839,positive,very weak / negligible,False
+Monthly_Spend,Diet_Quality,0.0358,0.4242,positive,very weak / negligible,False
+BMI,Monthly_Spend,-0.0328,0.4641,negative,very weak / negligible,False
+Age,Workout_Freq,-0.0305,0.4963,negative,very weak / negligible,False
+Avg_Steps,Diet_Quality,-0.0276,0.5379,negative,very weak / negligible,False
+BMI,Stress_Level,-0.0274,0.5413,negative,very weak / negligible,False
+Workout_Freq,Avg_Steps,0.0248,0.5795,positive,very weak / negligible,False
+BMI,Sleep_Hours,-0.0221,0.6212,negative,very weak / negligible,False
+Age,Sleep_Hours,0.0214,0.6337,positive,very weak / negligible,False
+Workout_Freq,Sleep_Hours,-0.0208,0.6421,negative,very weak / negligible,False
+Age,Diet_Quality,-0.0201,0.6543,negative,very weak / negligible,False
+Workout_Freq,Diet_Quality,-0.018,0.6882,negative,very weak / negligible,False
+Monthly_Spend,Stress_Level,0.0162,0.7173,positive,very weak / negligible,False
+Monthly_Spend,Sleep_Hours,0.0153,0.7324,positive,very weak / negligible,False
+Age,Stress_Level,-0.0136,0.7623,negative,very weak / negligible,False
+Avg_Steps,Stress_Level,0.0133,0.7659,positive,very weak / negligible,False
+Age,BMI,-0.013,0.7716,negative,very weak / negligible,False
+Sleep_Hours,Diet_Quality,0.0127,0.7763,positive,very weak / negligible,False
+BMI,Diet_Quality,0.0123,0.7846,positive,very weak / negligible,False
+Age,Monthly_Spend,-0.0102,0.8194,negative,very weak / negligible,False
+Stress_Level,Sleep_Hours,-0.0076,0.8648,negative,very weak / negligible,False
+Stress_Level,Diet_Quality,-0.0037,0.9334,negative,very weak / negligible,False
+Avg_Steps,Monthly_Spend,-0.0025,0.9553,negative,very weak / negligible,False

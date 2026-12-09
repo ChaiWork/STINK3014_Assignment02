@@ -1,0 +1,29 @@
+{
+  "chosen_k": 6,
+  "wcss": 2770.9385,
+  "silhouette_score": 0.1028,
+  "davies_bouldin_index": 2.0103,
+  "calinski_harabasz_index": 43.82,
+  "per_cluster_silhouette": {
+    "0": 0.0949,
+    "1": 0.106,
+    "2": 0.1349,
+    "3": 0.1172,
+    "4": 0.0972,
+    "5": 0.0727
+  },
+  "cluster_sizes": {
+    "0": 99,
+    "1": 65,
+    "2": 82,
+    "3": 83,
+    "4": 77,
+    "5": 94
+  },
+  "model_path": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\models\\kmeans_model.joblib",
+  "figures": {
+    "elbow_validation": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig05_kmeans_elbow_validation.png",
+    "cluster_profiles": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig06_kmeans_cluster_profiles.png",
+    "pca_distribution": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig07_kmeans_pca_and_distribution.png"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ari": 0.3761,
+  "nmi": 0.404,
+  "matched_customers": 305,
+  "alignment_percentage": 61.0,
+  "matched_pairs": [
+    {
+      "kmeans_cluster": 0,
+      "kmeans_name": "Mature Weight-Managers",
+      "ksom_cluster": 2,
+      "ksom_name": "Mature Weight-Managers",
+      "shared_customers": 75,
+      "pct_of_kmeans_cluster": 75.8,
+      "pct_of_ksom_cluster": 77.3
+    },
+    {
+      "kmeans_cluster": 1,
+      "kmeans_name": "Stressed Budget Exercisers",
+      "ksom_cluster": 5,
+      "ksom_name": "Well-Rested Budget Active",
+      "shared_customers": 6,
+      "pct_of_kmeans_cluster": 9.2,
+      "pct_of_ksom_cluster": 10.0
+    },
+    {
+      "kmeans_cluster": 2,
+      "kmeans_name": "High-Stress Walkers",
+      "ksom_cluster": 0,
+      "ksom_name": "High-Stress Walkers",
+      "shared_customers": 46,
+      "pct_of_kmeans_cluster": 56.1,
+      "pct_of_ksom_cluster": 66.7
+    },
+    {
+      "kmeans_cluster": 3,
+      "kmeans_name": "Older Sedentary Spenders",
+      "ksom_cluster": 4,
+      "ksom_name": "Mature Sedentary Spenders",
+      "shared_customers": 68,
+      "pct_of_kmeans_cluster": 81.9,
+      "pct_of_ksom_cluster": 63.6
+    },
+    {
+      "kmeans_cluster": 4,
+      "kmeans_name": "Active Poor-Diet Members",
+      "ksom_cluster": 1,
+      "ksom_name": "Active Poor-Diet Budget",
+      "shared_customers": 48,
+      "pct_of_kmeans_cluster": 62.3,
+      "pct_of_ksom_cluster": 58.5
+    },
+    {
+      "kmeans_cluster": 5,
+      "kmeans_name": "Young Nutrition-Focused",
+      "ksom_cluster": 3,
+      "ksom_name": "Young Nutrition Premium",
+      "shared_customers": 62,
+      "pct_of_kmeans_cluster": 66.0,
+      "pct_of_ksom_cluster": 72.9
+    }
+  ],
+  "figure_path": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig14_kmeans_vs_ksom_comparison.png"
+}

@@ -1,0 +1,11 @@
+Metric,KMeans,KSOM,Notes
+Number of Clusters (K),6,6,Matched K = 6 for fair direct comparison
+Customer-Space Silhouette Score (higher better),0.1028,0.0775,K-Means directly minimises Euclidean within-cluster variance
+Customer-Space Davies-Bouldin Index (lower better),2.0103,2.126,Both near ~2.0–2.1 reflecting diffuse uniform-like feature distributions
+Customer-Space Calinski-Harabasz Index (higher better),43.82,37.68,Variance ratio criterion across 500 samples
+SOM Neuron-Space Silhouette Score,N/A,0.2897,Evaluated over 64 trained SOM prototype weight vectors
+Quantisation Error (QE) — SOM-specific,N/A (WCSS = 2770.94),1.9397,Mean Euclidean distance from each customer to its BMU prototype
+Topographic Error (TE) — SOM-specific,N/A (No topology),0.024,97.6% of samples have adjacent 1st and 2nd BMUs on the 8x8 lattice
+Dead Neurons,N/A,0,All 64 neurons actively represent customers
+Min / Max Cluster Size,65 / 99,60 / 107,Both models produce well-balanced customer segments
+Cross-Model Agreement (ARI / NMI),ARI = 0.3761,NMI = 0.4040,Hungarian 1-to-1 matched overlap: 305/500 (61.0%)

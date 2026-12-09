@@ -1,0 +1,35 @@
+{
+  "best_experiment": "E3",
+  "grid_shape": [
+    8,
+    8
+  ],
+  "sigma": 3.0,
+  "learning_rate": 0.1,
+  "epochs": 100,
+  "qe": 1.9397,
+  "te": 0.024,
+  "dead_neurons": 0,
+  "chosen_k": 6,
+  "neuron_silhouette": 0.2897,
+  "customer_silhouette": 0.0775,
+  "customer_davies_bouldin": 2.126,
+  "customer_calinski_harabasz": 37.68,
+  "cluster_sizes": {
+    "0": 69,
+    "1": 82,
+    "2": 97,
+    "3": 85,
+    "4": 107,
+    "5": 60
+  },
+  "model_path": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\models\\ksom_best_model.joblib",
+  "figures": {
+    "experiments_qe_te": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig08_ksom_experiments_qe_te.png",
+    "k_validation": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig09_ksom_k_validation.png",
+    "topological_maps": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig10_ksom_umatrix_hits_clusters.png",
+    "component_planes": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig11_ksom_component_planes.png",
+    "cluster_profiles": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig12_ksom_cluster_profiles.png",
+    "segment_distribution": "D:\\UUM\\ASSIGNMENT\\SEM5\\NN\\ASS2\\STINK3014_Assignment02\\STINK3014_Assignment02\\outputs\\figures\\fig13_ksom_segment_distribution.png"
+  }
+}

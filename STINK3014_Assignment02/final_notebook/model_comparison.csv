@@ -1,0 +1,10 @@
+Comparison,K-Means,K-SOM
+Clustering approach,Partitional Voronoi centroids (Euclidean WCSS),2D competitive neural lattice + codebook clustering
+Number of clusters,6,6
+Silhouette Score,0.1028,0.0775
+Davies-Bouldin Index,2.0103,2.126
+Calinski-Harabasz Index,43.82,37.68
+Training Time (s),0.2188,2.76
+Additional algorithm-specific metrics,WCSS = 2770.94,"QE = 1.9397, TE = 0.0240, Dead = 0/64"
+Main strengths,Higher Euclidean compactness; fast convergence,2D topology preservation; U-Matrix & Component Planes
+Main limitations,Assumes convex clusters; no 2D topology map,Sensitive to η/epochs; two-stage clustering needed
